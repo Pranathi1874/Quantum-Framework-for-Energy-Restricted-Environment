@@ -1,0 +1,33 @@
+1,AES,"TotalSteps,TotalDistance",0.0044,30.0,Yes,No
+2,AES+QKD(Eve),"TotalSteps,TotalDistance",0,0.0,Yes,True
+3,AES+QKD(Secure),"TotalSteps,TotalDistance",0.0023,25.0,No,False
+1,AES Only,"TotalSteps,TotalDistance",0.0026999999999999997,0.0,No,No
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0662,5.25,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.10969999999999999,3.5,No,False
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.1205,7.2,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.1095,4.1499999999999995,No,False
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.1886,3.85,No,No
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.13440000000000002,2.75,No,No
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.126,2.55,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.09290000000000001,9.8,No,False
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0616,0.0,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.06770000000000001,2.85,No,False
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0719,2.4,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0637,4.699999999999999,No,False
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.10869999999999999,6.050000000000001,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.061,8.05,No,False
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0736,5.7,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0857,2.5999999999999996,No,False
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0605,3.45,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.06309999999999999,1.3,No,False
+1,AES Only,"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0876,3.75,No,No
+2,AES+QKD (Eve),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0,0,Yes,True
+3,AES+QKD (Secure),"Heart_Rate_Accuracy_Percent,Step_Count_Accuracy_Percent",0.0644,1.2,No,False
